@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: fahmirazdan/shoplite-backend:v1
+          image: fahmirazdan/shoplite-backend:v4
           ports:
             - containerPort: 3000
           env:
