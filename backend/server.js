@@ -34,6 +34,7 @@ async function initializeDatabase() {
 
   pool = mysql.createPool({
     ...dbConfig,
+    allowPublicKeyRetrieval: true,
     waitForConnections: true,
     connectionLimit: 10,
     connectTimeout: 5000
